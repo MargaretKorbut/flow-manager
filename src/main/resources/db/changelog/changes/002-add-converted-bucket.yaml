@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-add-converted-bucket
+      author: student
+      changes:
+        - addColumn:
+            tableName: file_records
+            columns:
+              - column:
+                  name: converted_bucket
+                  type: varchar(255)
